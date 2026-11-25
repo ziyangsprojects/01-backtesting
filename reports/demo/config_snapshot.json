@@ -1,0 +1,21 @@
+{
+  "data": {
+    "source": "synthetic",
+    "seed": 7,
+    "n_assets": 5,
+    "n_periods": 1260,
+    "start_date": "2018-01-02"
+  },
+  "strategy": {
+    "fast_window": 20,
+    "slow_window": 100
+  },
+  "backtest": {
+    "transaction_cost_bps": 10.0,
+    "annualization": 252
+  },
+  "evaluation": {
+    "in_sample_end": "2021-12-31"
+  },
+  "output_dir": "reports/demo"
+}
